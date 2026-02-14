@@ -1,0 +1,91 @@
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\eidproject.exe
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\eidproject.deps.json
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\eidproject.runtimeconfig.json
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\eidproject.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\eidproject.pdb
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject_MarkupCompile.cache
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject_MarkupCompile.lref
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.g.resources
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.AssemblyInfoInputs.cache
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.AssemblyInfo.cs
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.csproj.CoreCompileInputs.cache
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\refint\eidproject.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.pdb
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.genruntimeconfig.cache
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\ref\eidproject.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.csproj.AssemblyReference.cache
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\eidproject.csproj.Up2Date
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\App.baml
+C:\Users\elitebook 840 G6\source\repos\eidproject\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\elitebook 840 G6\source\repos\eidproject\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\eidproject.exe
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\eidproject.deps.json
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\eidproject.runtimeconfig.json
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\eidproject.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\eidproject.pdb
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\Newtonsoft.Json.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.csproj.AssemblyReference.cache
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\App.baml
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\App.g.cs
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject_MarkupCompile.cache
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject_MarkupCompile.lref
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\MainWindow.baml
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.g.resources
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.GeneratedMSBuildEditorConfig.editorconfig
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.AssemblyInfoInputs.cache
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.AssemblyInfo.cs
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.csproj.CoreCompileInputs.cache
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.sourcelink.json
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.csproj.Up2Date
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.dll
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\refint\eidproject.dll
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.pdb
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\eidproject.genruntimeconfig.cache
+C:\git\project-wpf-Parniafazeli\eidproject\obj\Debug\net8.0-windows\ref\eidproject.dll

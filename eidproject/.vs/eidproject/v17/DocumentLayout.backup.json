@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\viewmodel\\eventsviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:viewmodel\\eventsviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\viewmodel\\eventsitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:viewmodel\\eventsitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\models\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:models\\events.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\converters\\durationminutestopixelconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:converters\\durationminutestopixelconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\data\\eventsdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:data\\eventsdataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|c:\\git\\project-wpf-parniafazeli\\eidproject\\eidproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F6753225-CF13-44BF-ACF3-2918522B3FF4}|eidproject.csproj|solutionrelative:eidproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventsItemViewModel.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\ViewModel\\EventsItemViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\EventsItemViewModel.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\ViewModel\\EventsItemViewModel.cs",
+              "RelativeToolTip": "ViewModel\\EventsItemViewModel.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA1wCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T13:54:16.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventsViewModels.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\ViewModel\\EventsViewModels.cs",
+              "RelativeDocumentMoniker": "ViewModel\\EventsViewModels.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\ViewModel\\EventsViewModels.cs",
+              "RelativeToolTip": "ViewModel\\EventsViewModels.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAADwvx8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T13:25:17.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Events.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\Models\\Events.cs",
+              "RelativeDocumentMoniker": "Models\\Events.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\Models\\Events.cs",
+              "RelativeToolTip": "Models\\Events.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T12:59:25.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T18:00:33.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-24T18:00:37.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "eidproject.csproj",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\eidproject.csproj",
+              "RelativeDocumentMoniker": "eidproject.csproj",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\eidproject.csproj",
+              "RelativeToolTip": "eidproject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-26T13:09:04.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventsDataprovider.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\Data\\EventsDataprovider.cs",
+              "RelativeDocumentMoniker": "Data\\EventsDataprovider.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\Data\\EventsDataprovider.cs",
+              "RelativeToolTip": "Data\\EventsDataprovider.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA3wBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T13:09:54.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DurationminutesToPixelConverter.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\Converters\\DurationminutesToPixelConverter.cs",
+              "RelativeDocumentMoniker": "Converters\\DurationminutesToPixelConverter.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\Converters\\DurationminutesToPixelConverter.cs",
+              "RelativeToolTip": "Converters\\DurationminutesToPixelConverter.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-31T21:24:12.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-01T10:23:13.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\git\\project-wpf-Parniafazeli\\eidproject\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-06T12:12:56.248Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
